@@ -1,2 +1,2 @@
 # hello-world
-Este repositorio es para practicar el GitHub flujo
+Hola, me llamo soy inquietocool30 y estoy aprendiendo Github desde cero
